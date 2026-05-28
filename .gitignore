@@ -204,3 +204,6 @@ calibration_*.npy
 *.heic
 *.ico
 *.raw
+!docs/
+!docs/assets/
+!docs/assets/*.png
