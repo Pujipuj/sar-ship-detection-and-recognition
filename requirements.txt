@@ -1,0 +1,9 @@
+opencv-python
+pillow
+PyQt5
+pandas
+matplotlib
+scikit-learn
+torch
+torchvision
+ultralytics
